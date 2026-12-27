@@ -49,7 +49,7 @@ class Solution {
 
         while(j < root2->children.size()) {
             TreeNode* child2 = root2->children[j];
-            TreeNode* child = new TreeNode(child2->val);
+            TreeNode* child = solve(NULL, child2->val);
             children.push_back(child);
             j++;
         }
